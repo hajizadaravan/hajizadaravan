@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ravan Hajizada
+# Hajizada Ravan
 
 Developer · Baku, Azerbaijan
 
