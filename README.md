@@ -1,43 +1,27 @@
-<div align="center">
+<p align="center"><a
+  href="https://www.reavann.com"><picture><source
+  media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img
+  src="assets/hero-dark.svg" width="824" align="top"
+  alt="Hajizada Ravan, developer in Baku, Azerbaijan"></picture></a><a
+  href="https://github.com/reav4nn/omamail"><picture><source
+  media="(prefers-color-scheme: light)" srcset="assets/omamail-light.svg"><img
+  src="assets/omamail-dark.svg" width="412" align="top"
+  alt="omamail: Gmail client for the Omarchy shell, driven from the keyboard. Rust, QML"></picture></a><a
+  href="https://www.reavann.com"><picture><source
+  media="(prefers-color-scheme: light)" srcset="assets/omatify-light.svg"><img
+  src="assets/omatify-dark.svg" width="412" align="top"
+  alt="Omatify: Spotify in the Omarchy shell, with a drum kit that plays along. Private beta. Rust, QML"></picture></a><a
+  href="https://omarchy.org"><picture><source
+  media="(prefers-color-scheme: light)" srcset="assets/omarchy-light.svg"><img
+  src="assets/omarchy-dark.svg" width="412" align="top"
+  alt="Omarchy logo"></picture></a><a
+  href="https://github.com/hajizadaravan?tab=repositories"><picture><source
+  media="(prefers-color-scheme: light)" srcset="assets/tools-light.svg"><img
+  src="assets/tools-dark.svg" width="412" align="top"
+  alt="Omarchy (Arch Linux, Hyprland). Rust, Python, TypeScript, Kotlin, C#, C++, JavaScript, Bash. React, Next.js, React Native, ASP.NET Core, Node.js. PostgreSQL, MySQL. Docker, Git, FFmpeg. Reverse engineering, security tooling."></picture></a></p>
 
-# Hajizada Ravan
-
-Developer · Baku, Azerbaijan
-
-[reavann.com](https://www.reavann.com) · [LinkedIn](https://linkedin.com/in/ravan-hajizada) · [info@reavann.com](mailto:info@reavann.com)
-
-</div>
-
----
-
-### Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**concord**](https://github.com/hajizadaravan/concord) | Automated cross-checking and verification for freight & customs documents | Python |
-| [**omamail**](https://github.com/hajizadaravan/omamail) | Gmail client for the Omarchy shell environment | Rust |
-| [**prompt-guard**](https://github.com/hajizadaravan/prompt-guard) | Prompt injection detection and defense for AI agents | Python |
-| [**openexport**](https://github.com/hajizadaravan/openexport) | Local project export tool for OpenCut via FFmpeg | TypeScript, FFmpeg |
-| [**MiUnlocker**](https://github.com/hajizadaravan/MiUnlocker) | On-device tool for unlocking Xiaomi bootloaders | Kotlin, Android |
-
----
-
-### Tech & Tools
-
-```text
-Languages   ::  Rust, Python, TypeScript, Kotlin, C#, C++, JavaScript, Bash
-Web & Apps  ::  React, Next.js, React Native, ASP.NET Core, Node.js
-Database    ::  PostgreSQL, MySQL
-Environment ::  Linux, Docker, Git
-Other       ::  Reverse Engineering, FFmpeg, Security Tooling
-```
-
----
-
-### Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hajizadaravan&show_icons=false&bg_color=0c0c0c&title_color=f1f1ee&text_color=8d8d89&border_radius=0&hide_border=true" height="140" alt="GitHub Stats" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hajizadaravan&layout=compact&bg_color=0c0c0c&title_color=f1f1ee&text_color=8d8d89&border_radius=0&hide_border=true" height="140" alt="Top Languages" />
-</div>
+<p align="center">
+  <a href="https://www.reavann.com">reavann.com</a> ·
+  <a href="https://linkedin.com/in/ravan-hajizada">LinkedIn</a> ·
+  <a href="mailto:info@reavann.com">info@reavann.com</a>
+</p>
