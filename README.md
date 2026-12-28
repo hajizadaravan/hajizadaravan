@@ -6,7 +6,7 @@
   href="https://github.com/reav4nn/omamail"><picture><source
   media="(prefers-color-scheme: light)" srcset="assets/omamail-light.svg"><img
   src="assets/omamail-dark.svg" width="412" align="top"
-  alt="omamail: Gmail client for the Omarchy shell, driven from the keyboard. Rust, QML"></picture></a><a
+  alt="omamail: mail client for the Omarchy shell, driven from the keyboard. Rust, QML"></picture></a><a
   href="https://www.reavann.com"><picture><source
   media="(prefers-color-scheme: light)" srcset="assets/omatify-light.svg"><img
   src="assets/omatify-dark.svg" width="412" align="top"
